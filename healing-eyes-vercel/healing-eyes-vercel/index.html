@@ -3,1679 +3,512 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Healing Eyes Academy | Iridology Training</title>
+<title>Healing Eyes | Iridology &amp; Sclerology Readings and the Healing Eyes Academy</title>
+<meta name="description" content="Iris and sclera readings by Samantha McGee, Iridologist and Sclerologist. Fully virtual. Plus the Healing Eyes Academy, an eight-week live iridology training.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet">
 <style>
-:root {
-  --cream: #FBF6E9;
-  --cream-deep: #F5EBD6;
-  --ivory: #FEFAF1;
-  --navy: #1A2B5C;
-  --navy-deep: #0F1B3D;
-  --sage: #7BB99F;
-  --sage-deep: #5A9479;
-  --charcoal: #2A2A2A;
-  --gold: #B8935A;
-  --gold-light: #D4B68A;
-  --rust: #B85C3A;
-}
-
-* { margin: 0; padding: 0; box-sizing: border-box; }
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
-
-body {
-  font-family: 'Inter', sans-serif;
-  background: var(--cream);
-  color: var(--charcoal);
-  line-height: 1.6;
-  font-weight: 300;
-  -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
-}
-
-img { max-width: 100%; display: block; }
-
-h1, h2, h3, h4 {
-  font-family: 'Bebas Neue', sans-serif;
-  letter-spacing: 0.02em;
-  color: var(--navy);
-  font-weight: normal;
-  line-height: 1;
-}
-
-/* ─────── AMAZON STOREFRONT BAR ─────── */
-.amazon-bar {
-  background: var(--navy);
-  text-align: center;
-  padding: 10px 16px;
-  position: relative;
-  z-index: 200;
-}
-.amazon-bar a {
-  color: var(--cream);
-  text-decoration: none;
-  font-family: 'Inter', sans-serif;
-  font-size: 13.5px;
-  font-weight: 500;
-  letter-spacing: 0.01em;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  flex-wrap: wrap;
-  justify-content: center;
-}
-.amazon-bar a .shop-arrow {
-  color: var(--gold-light);
-  text-decoration: underline;
-  text-underline-offset: 2px;
-}
-.amazon-bar a:hover .shop-arrow { color: var(--cream); }
-.amazon-bar .ftc {
-  display: block;
-  font-size: 10px;
-  color: var(--gold);
-  margin-top: 3px;
-  font-weight: 400;
-  letter-spacing: 0.02em;
-}
-
-/* ─────── NAV ─────── */
-nav {
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  background: rgba(251, 246, 233, 0.94);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  border-bottom: 1px solid rgba(26, 43, 92, 0.06);
-  padding: 12px 5%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-.nav-logo img { height: 40px; width: auto; }
-.nav-links { display: none; gap: 28px; list-style: none; }
-.nav-links a {
-  font-family: 'Bebas Neue', sans-serif;
-  letter-spacing: 0.18em;
-  font-size: 13px;
-  color: var(--navy);
-  text-decoration: none;
-  position: relative;
-  transition: color 0.3s;
-}
-.nav-links a.active { color: var(--sage-deep); }
-.nav-links a.active::after { content: ""; position: absolute; bottom: -6px; left: 0; right: 0; height: 1px; background: var(--sage-deep); }
-.nav-links a::after { content: ""; position: absolute; bottom: -6px; left: 0; width: 0; height: 1px; background: var(--sage-deep); transition: width 0.3s; }
-.nav-links a:hover { color: var(--sage-deep); }
-.nav-links a:hover::after { width: 100%; }
-.nav-toggle { display: flex; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; padding: 4px 8px; }
-.nav-toggle span { width: 22px; height: 2px; background: var(--navy); transition: 0.3s; }
-.nav-cta {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 11px 26px;
-  background: var(--sage);
-  color: white;
-  text-decoration: none;
-  font-family: 'Bebas Neue', sans-serif;
-  letter-spacing: 0.2em;
-  font-size: 13px;
-  transition: all 0.3s;
-}
-.nav-cta::after { content: "\2192"; font-family: 'Inter', sans-serif; transition: transform 0.3s; }
-.nav-cta:hover { background: var(--sage-deep); transform: translateY(-1px); }
-.nav-cta:hover::after { transform: translateX(4px); }
-
-/* ─────── HERO ─────── */
-.hero {
-  background: var(--cream);
-  padding: 60px 6% 60px;
-  display: flex;
-  flex-direction: column;
-  gap: 48px;
-  position: relative;
-  overflow: hidden;
-}
-.hero-text { position: relative; z-index: 2; }
-
-/* COHORT BANNER */
-.cohort-banner {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  background: var(--navy);
-  color: var(--gold-light);
-  padding: 10px 18px;
-  font-family: 'Bebas Neue';
-  letter-spacing: 0.2em;
-  font-size: 11px;
-  margin-bottom: 24px;
-}
-.cohort-banner::before {
-  content: "";
-  width: 8px; height: 8px;
-  border-radius: 50%;
-  background: var(--gold);
-  animation: pulse 2s infinite;
-}
-@keyframes pulse {
-  0%, 100% { opacity: 1; transform: scale(1); }
-  50% { opacity: 0.6; transform: scale(1.3); }
-}
-
-.hero-kicker {
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: 11px;
-  letter-spacing: 0.4em;
-  color: var(--sage-deep);
-  margin-bottom: 18px;
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-.hero-kicker::before { content: ""; width: 28px; height: 1px; background: var(--sage-deep); }
-
-.hero h1 {
-  font-size: clamp(44px, 12vw, 64px);
-  margin-bottom: 22px;
-  color: var(--navy);
-  line-height: 0.96;
-}
-.hero h1 .accent {
-  font-family: 'Cormorant Garamond', serif;
-  font-style: italic;
-  font-weight: 300;
-  color: var(--rust);
-  text-transform: lowercase;
-  letter-spacing: 0;
-  display: block;
-  font-size: 0.5em;
-  margin-top: 12px;
-}
-
-.hero-body {
-  font-size: 16px;
-  line-height: 1.75;
-  color: var(--charcoal);
-  margin-bottom: 32px;
-  font-weight: 300;
-}
-
-.btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  padding: 18px 36px;
-  background: var(--sage);
-  color: white;
-  text-decoration: none;
-  font-family: 'Bebas Neue', sans-serif;
-  letter-spacing: 0.2em;
-  font-size: 14px;
-  border: none;
-  cursor: pointer;
-  transition: all 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
-}
-.btn::after { content: "\2192"; font-family: 'Inter', sans-serif; transition: transform 0.4s; }
-.btn:hover { background: var(--sage-deep); transform: translateY(-2px); box-shadow: 0 12px 28px rgba(91, 148, 121, 0.3); }
-.btn:hover::after { transform: translateX(6px); }
-.btn-large { padding: 22px 44px; font-size: 16px; }
-
-.hero-secondary-link {
-  display: inline-block;
-  margin-left: 16px;
-  margin-top: 16px;
-  font-family: 'Cormorant Garamond';
-  font-style: italic;
-  font-size: 16px;
-  color: var(--charcoal);
-  opacity: 0.7;
-  text-decoration: none;
-  transition: opacity 0.3s;
-}
-.hero-secondary-link:hover { opacity: 1; color: var(--navy); }
-
-.hero-image-wrap {
-  position: relative;
-  z-index: 1;
-}
-.hero-image-wrap::before {
-  content: "";
-  position: absolute;
-  top: -16px; left: -16px;
-  right: 24px; bottom: 24px;
-  border: 1px solid var(--gold);
-  z-index: 0;
-  pointer-events: none;
-}
-.hero-image {
-  width: 100%;
-  aspect-ratio: 4/5;
-  object-fit: cover;
-  position: relative;
-  z-index: 1;
-  filter: contrast(1.03) saturate(1.02);
-  box-shadow: 0 16px 40px rgba(15, 27, 61, 0.15);
-}
-
-/* ─────── THE READINGS ─────── */
-.readings {
-  padding: 100px 5%;
-  background: var(--cream);
-}
-.reading-cards {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 20px;
-  max-width: 1100px;
-  margin: 0 auto;
-}
-
-/* ─────── COHORT TEASER BAR ─────── */
-.cohort-teaser {
-  background: var(--cream);
-  padding: 18px 5% 0;
-}
-.cohort-teaser-inner {
-  max-width: 1000px;
-  margin: 0 auto;
-  background: var(--ivory);
-  border: 1px solid rgba(26,43,92,0.15);
-  border-radius: 6px;
-  padding: 12px 20px;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  text-align: center;
-}
-.cohort-teaser-text {
-  font-size: 12.5px;
-  color: var(--charcoal);
-  letter-spacing: 0.01em;
-}
-.cohort-teaser-text b { color: var(--navy); }
-.cohort-teaser-btn {
-  display: inline-block;
-  padding: 7px 16px;
-  background: var(--navy);
-  color: var(--cream);
-  text-decoration: none;
-  font-family: 'Bebas Neue';
-  letter-spacing: 0.15em;
-  font-size: 11px;
-  border-radius: 3px;
-  white-space: nowrap;
-  transition: background 0.3s;
-}
-.cohort-teaser-btn:hover { background: var(--navy-deep); }
-
-/* ─────── WORKSHOP FEATURE BANNER ─────── */
-.workshop-feature {
-  background: var(--cream);
-  padding: 32px 5% 8px;
-}
-.workshop-card {
-  max-width: 1000px;
-  margin: 0 auto;
-  background: var(--navy-deep);
-  border: 1px solid var(--gold);
-  border-radius: 8px;
-  padding: 40px 32px;
-  position: relative;
-  overflow: hidden;
-  text-align: center;
-}
-.workshop-card::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(ellipse at top, rgba(184,147,90,0.22), transparent 65%);
-  pointer-events: none;
-}
-.workshop-inner { position: relative; z-index: 1; }
-.workshop-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  background: var(--gold);
-  color: var(--navy);
-  font-family: 'Bebas Neue';
-  letter-spacing: 0.22em;
-  font-size: 12px;
-  padding: 7px 18px;
-  border-radius: 3px;
-  margin-bottom: 20px;
-}
-.workshop-badge::before {
-  content: "";
-  width: 8px; height: 8px;
-  border-radius: 50%;
-  background: var(--navy);
-  animation: pulse 2s infinite;
-}
-.workshop-card h2 {
-  font-family: 'Bebas Neue';
-  font-size: clamp(34px, 8vw, 52px);
-  color: var(--cream);
-  line-height: 1;
-  margin-bottom: 8px;
-}
-.workshop-card h2 .em {
-  font-family: 'Cormorant Garamond', serif;
-  font-style: italic;
-  font-weight: 300;
-  color: var(--gold-light);
-  text-transform: lowercase;
-}
-.workshop-dates {
-  font-family: 'Cormorant Garamond', serif;
-  font-style: italic;
-  font-size: 18px;
-  color: var(--gold-light);
-  margin-bottom: 20px;
-}
-.workshop-price {
-  font-family: 'Bebas Neue';
-  font-size: 52px;
-  color: var(--cream);
-  line-height: 1;
-  margin-bottom: 4px;
-}
-.workshop-price .was {
-  font-family: 'Cormorant Garamond', serif;
-  font-style: italic;
-  font-size: 24px;
-  color: rgba(254,250,241,0.5);
-  text-decoration: line-through;
-  margin-right: 10px;
-  vertical-align: middle;
-}
-.workshop-desc {
-  font-size: 15px;
-  line-height: 1.7;
-  color: rgba(254,250,241,0.88);
-  max-width: 620px;
-  margin: 16px auto 12px;
-  font-weight: 300;
-}
-.workshop-bonus {
-  font-family: 'Cormorant Garamond', serif;
-  font-style: italic;
-  font-size: 16px;
-  color: var(--gold-light);
-  margin-bottom: 26px;
-}
-.workshop-cta {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  padding: 18px 40px;
-  background: var(--gold);
-  color: var(--navy);
-  text-decoration: none;
-  font-family: 'Bebas Neue';
-  letter-spacing: 0.2em;
-  font-size: 16px;
-  border-radius: 4px;
-  transition: all 0.3s;
-}
-.workshop-cta::after { content: "\2192"; font-family: 'Inter'; transition: transform 0.3s; }
-.workshop-cta:hover { background: var(--cream); transform: translateY(-2px); box-shadow: 0 12px 28px rgba(184,147,90,0.35); }
-.workshop-cta:hover::after { transform: translateX(5px); }
-.workshop-seats {
-  display: block;
-  margin-top: 14px;
-  font-size: 12px;
-  letter-spacing: 0.05em;
-  color: rgba(254,250,241,0.6);
-}
-@media (min-width: 700px) {
-  .workshop-card { padding: 52px 44px; }
-}
-
-.reading-card {
-  background: var(--ivory);
-  border: 1px solid var(--navy);
-  padding: 34px 28px;
-  display: flex;
-  flex-direction: column;
-  position: relative;
-  transition: all 0.4s;
-}
-.reading-card::before {
-  content: "";
-  position: absolute;
-  top: 14px; left: 14px; right: 14px; bottom: 14px;
-  border: 1px solid rgba(184, 147, 90, 0);
-  pointer-events: none;
-  transition: border-color 0.4s;
-}
-.reading-card:hover { transform: translateY(-4px); box-shadow: 0 16px 36px rgba(15, 27, 61, 0.1); }
-.reading-card:hover::before { border-color: rgba(184, 147, 90, 0.4); }
-.reading-tier {
-  font-family: 'Bebas Neue';
-  font-size: 11px;
-  letter-spacing: 0.35em;
-  color: var(--sage-deep);
-  margin-bottom: 12px;
-}
-.reading-name {
-  font-family: 'Bebas Neue';
-  font-size: 28px;
-  color: var(--navy);
-  line-height: 1;
-  margin-bottom: 6px;
-}
-.reading-price {
-  font-family: 'Bebas Neue';
-  font-size: 46px;
-  color: var(--gold);
-  line-height: 1;
-  margin-bottom: 18px;
-}
-.reading-price .was {
-  font-family: 'Cormorant Garamond', serif;
-  font-style: italic;
-  font-size: 24px;
-  color: var(--charcoal);
-  opacity: 0.5;
-  text-decoration: line-through;
-  margin-right: 10px;
-  vertical-align: middle;
-}
-.reading-desc {
-  font-size: 14px;
-  line-height: 1.7;
-  color: var(--charcoal);
-  margin-bottom: 28px;
-  flex-grow: 1;
-}
-.reading-card.featured {
-  background: var(--navy);
-  border-color: var(--gold);
-}
-.reading-card.featured::before { display: none; }
-.reading-card.featured::after {
-  content: "DIRECT ACCESS";
-  position: absolute;
-  top: -12px; left: 50%;
-  transform: translateX(-50%);
-  background: var(--gold);
-  color: var(--navy);
-  font-family: 'Bebas Neue';
-  letter-spacing: 0.25em;
-  font-size: 11px;
-  padding: 6px 18px;
-  white-space: nowrap;
-}
-.reading-card.featured .reading-tier { color: var(--gold-light); }
-.reading-card.featured .reading-name { color: var(--cream); }
-.reading-card.featured .reading-price { color: var(--gold-light); }
-.reading-card.featured .reading-desc { color: rgba(254, 250, 241, 0.9); }
-.reading-card.featured .track-cta { background: var(--gold); color: var(--navy); }
-.reading-card.featured .track-cta:hover { background: var(--cream); }
-.academy-strip {
-  max-width: 1000px;
-  margin: 64px auto 0;
-  background: var(--navy-deep);
-  border-radius: 8px;
-  padding: 30px 28px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 18px;
-  text-align: center;
-  box-shadow: 0 0 0 1px var(--gold), 0 14px 34px rgba(15, 27, 61, 0.18);
-}
-.academy-strip-kicker {
-  font-family: 'Bebas Neue';
-  font-size: 13px;
-  letter-spacing: 0.3em;
-  color: var(--gold-light);
-}
-.academy-strip-title {
-  font-family: 'Cormorant Garamond', serif;
-  font-style: italic;
-  font-size: 28px;
-  line-height: 1.15;
-  color: var(--cream);
-  margin-top: 4px;
-}
-.academy-strip-meta {
-  font-size: 14px;
-  color: #C9D2E3;
-  margin-top: 8px;
-  letter-spacing: 0.02em;
-}
-.academy-strip-meta b { color: var(--gold-light); font-weight: 600; }
-.academy-strip-btn {
-  display: inline-block;
-  padding: 14px 30px;
-  background: var(--gold);
-  color: var(--navy-deep);
-  text-decoration: none;
-  font-family: 'Bebas Neue';
-  font-size: 16px;
-  letter-spacing: 0.18em;
-  border-radius: 3px;
-  white-space: nowrap;
-  transition: background 0.3s;
-}
-.academy-strip-btn:hover { background: var(--gold-light); }
-@media (min-width: 760px) {
-  .academy-strip {
-    flex-direction: row;
-    justify-content: space-between;
-    text-align: left;
-    padding: 30px 40px;
-  }
-}
-
-/* ─────── WHO THIS IS FOR ─────── */
-.who {
-  padding: 100px 5%;
-  background: var(--ivory);
-}
-.section-header {
-  text-align: center;
-  margin-bottom: 60px;
-  max-width: 720px;
-  margin-left: auto;
-  margin-right: auto;
-}
-.section-kicker {
-  font-family: 'Bebas Neue';
-  font-size: 12px;
-  letter-spacing: 0.4em;
-  color: var(--sage-deep);
-  margin-bottom: 14px;
-}
-.section-header h2 {
-  font-size: clamp(36px, 9vw, 56px);
-  margin-bottom: 20px;
-  line-height: 1.05;
-}
-.section-header h2 .em {
-  font-family: 'Cormorant Garamond', serif;
-  font-style: italic;
-  font-weight: 300;
-  color: var(--rust);
-  text-transform: lowercase;
-}
-.section-header p {
-  font-family: 'Cormorant Garamond', serif;
-  font-style: italic;
-  font-size: 18px;
-  color: var(--charcoal);
-  font-weight: 400;
-  line-height: 1.5;
-}
-
-.who-intro {
-  text-align: center;
-  max-width: 700px;
-  margin: 0 auto 48px;
-  font-size: 16px;
-  line-height: 1.8;
-  color: var(--charcoal);
-  font-weight: 300;
-}
-
-.who-cards {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 20px;
-  max-width: 1100px;
-  margin: 0 auto;
-}
-.who-card {
-  background: var(--cream);
-  border: 1px solid var(--navy);
-  padding: 32px 28px;
-  transition: all 0.4s;
-  position: relative;
-}
-.who-card::before {
-  content: "";
-  position: absolute;
-  top: 14px; left: 14px;
-  right: 14px; bottom: 14px;
-  border: 1px solid rgba(184, 147, 90, 0);
-  pointer-events: none;
-  transition: border-color 0.4s;
-}
-.who-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 16px 36px rgba(15, 27, 61, 0.1);
-}
-.who-card:hover::before { border-color: rgba(184, 147, 90, 0.4); }
-
-.who-card-num {
-  font-family: 'Cormorant Garamond';
-  font-style: italic;
-  font-size: 36px;
-  color: var(--gold);
-  line-height: 1;
-  margin-bottom: 16px;
-}
-.who-card h3 {
-  font-family: 'Bebas Neue';
-  font-size: 22px;
-  color: var(--navy);
-  margin-bottom: 14px;
-  line-height: 1.1;
-}
-.who-card p {
-  font-size: 14px;
-  line-height: 1.7;
-  color: var(--charcoal);
-}
-
-/* ─────── CURRICULUM ─────── */
-.curriculum {
-  padding: 100px 5%;
-  background: var(--cream);
-}
-.curriculum-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 16px;
-  max-width: 1100px;
-  margin: 0 auto;
-}
-.module {
-  background: white;
-  padding: 24px 28px;
-  border-left: 3px solid var(--sage);
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  transition: all 0.4s;
-}
-.module:hover {
-  border-left-color: var(--gold);
-  transform: translateX(4px);
-}
-.module-num {
-  font-family: 'Bebas Neue';
-  font-size: 11px;
-  letter-spacing: 0.3em;
-  color: var(--sage-deep);
-}
-.module h3 {
-  font-family: 'Bebas Neue';
-  font-size: 20px;
-  color: var(--navy);
-  line-height: 1.1;
-  margin-bottom: 6px;
-}
-.module p {
-  font-size: 14px;
-  line-height: 1.65;
-  color: var(--charcoal);
-}
-
-/* ─────── THREE TRACKS — THE CRITICAL SECTION ─────── */
-.tracks {
-  padding: 100px 5%;
-  background: var(--ivory);
-}
-.tracks-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 24px;
-  max-width: 1280px;
-  margin: 0 auto;
-}
-.track-card {
-  background: white;
-  border: 1px solid var(--navy);
-  padding: 36px 28px;
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  transition: all 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
-}
-.track-card:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 24px 48px rgba(26, 43, 92, 0.15);
-}
-
-.track-card.featured {
-  background: var(--navy);
-  color: white;
-  border-color: var(--gold);
-  position: relative;
-}
-.track-card.featured::before {
-  content: "MOST POPULAR";
-  position: absolute;
-  top: -12px;
-  left: 50%;
-  transform: translateX(-50%);
-  background: var(--gold);
-  color: var(--navy);
-  font-family: 'Bebas Neue';
-  letter-spacing: 0.25em;
-  font-size: 11px;
-  padding: 6px 18px;
-  white-space: nowrap;
-}
-
-.track-card.elite {
-  background: linear-gradient(180deg, var(--cream) 0%, var(--ivory) 100%);
-  border-color: var(--gold);
-  position: relative;
-}
-.track-card.elite::before {
-  content: "PRIVATE · 2 SEATS";
-  position: absolute;
-  top: -12px;
-  left: 50%;
-  transform: translateX(-50%);
-  background: var(--navy);
-  color: var(--gold-light);
-  font-family: 'Bebas Neue';
-  letter-spacing: 0.25em;
-  font-size: 11px;
-  padding: 6px 18px;
-  white-space: nowrap;
-}
-
-.track-tier {
-  font-family: 'Bebas Neue';
-  font-size: 11px;
-  letter-spacing: 0.35em;
-  color: var(--sage-deep);
-  margin-bottom: 8px;
-}
-.track-card.featured .track-tier { color: var(--gold-light); }
-.track-card.elite .track-tier { color: var(--gold); }
-
-.track-name {
-  font-family: 'Bebas Neue';
-  font-size: 32px;
-  color: var(--navy);
-  margin-bottom: 8px;
-  line-height: 1;
-}
-.track-card.featured .track-name { color: var(--cream); }
-
-.track-tagline {
-  font-family: 'Cormorant Garamond';
-  font-style: italic;
-  font-size: 16px;
-  color: var(--charcoal);
-  opacity: 0.75;
-  margin-bottom: 24px;
-  line-height: 1.4;
-}
-.track-card.featured .track-tagline { color: rgba(254, 250, 241, 0.85); opacity: 1; }
-
-.track-price-block {
-  padding: 24px 0;
-  border-top: 1px solid rgba(26, 43, 92, 0.15);
-  border-bottom: 1px solid rgba(26, 43, 92, 0.15);
-  margin-bottom: 28px;
-}
-.track-card.featured .track-price-block {
-  border-color: rgba(184, 147, 90, 0.3);
-}
-
-.track-price {
-  font-family: 'Bebas Neue';
-  font-size: 56px;
-  color: var(--navy);
-  line-height: 1;
-}
-.track-card.featured .track-price { color: var(--gold-light); }
-
-.track-cap {
-  font-family: 'Cormorant Garamond';
-  font-style: italic;
-  font-size: 13px;
-  color: var(--charcoal);
-  opacity: 0.65;
-  margin-top: 6px;
-}
-.track-card.featured .track-cap { color: rgba(254, 250, 241, 0.7); opacity: 1; }
-
-.track-includes {
-  list-style: none;
-  margin: 0 0 32px;
-  padding: 0;
-  flex-grow: 1;
-}
-.track-includes li {
-  padding: 10px 0;
-  font-size: 14px;
-  color: var(--charcoal);
-  display: flex;
-  align-items: flex-start;
-  gap: 10px;
-  line-height: 1.5;
-}
-.track-card.featured .track-includes li { color: rgba(254, 250, 241, 0.92); }
-
-.track-includes li::before {
-  content: "\2713";
-  color: var(--sage-deep);
-  font-weight: 700;
-  flex-shrink: 0;
-  margin-top: 2px;
-}
-.track-card.featured .track-includes li::before { color: var(--gold-light); }
-
-.track-includes li.highlight {
-  font-weight: 500;
-  color: var(--navy);
-}
-.track-card.featured .track-includes li.highlight { color: var(--cream); }
-
-.track-cta {
-  display: block;
-  text-align: center;
-  padding: 18px 24px;
-  background: var(--sage);
-  color: white;
-  text-decoration: none;
-  font-family: 'Bebas Neue';
-  letter-spacing: 0.2em;
-  font-size: 14px;
-  transition: all 0.3s;
-}
-.track-cta:hover { background: var(--sage-deep); }
-.track-cta.sold-out { background: #CFC7B6; color: #5E5848; cursor: default; pointer-events: none; }
-.reading-card.is-sold-out .reading-price { opacity: 0.55; }
-
-.track-card.featured .track-cta {
-  background: var(--gold);
-  color: var(--navy);
-}
-.track-card.featured .track-cta:hover {
-  background: var(--cream);
-}
-
-.track-card.elite .track-cta {
-  background: var(--navy);
-  color: var(--cream);
-}
-.track-card.elite .track-cta:hover {
-  background: var(--navy-deep);
-  color: white;
-}
-
-/* ─── SINGLE OFFER CARD (collapsed from three tracks) ─── */
-.offer-grid {
-  max-width: 540px;
-  margin: 0 auto;
-}
-.track-card.solo {
-  background: var(--navy);
-  color: white;
-  border-color: var(--gold);
-  position: relative;
-}
-.track-card.solo::before {
-  content: "ONLY 10 SEATS";
-  position: absolute;
-  top: -12px;
-  left: 50%;
-  transform: translateX(-50%);
-  background: var(--gold);
-  color: var(--navy);
-  font-family: 'Bebas Neue';
-  letter-spacing: 0.25em;
-  font-size: 11px;
-  padding: 6px 18px;
-  white-space: nowrap;
-}
-.track-card.solo .track-tier { color: var(--gold-light); }
-.track-card.solo .track-name { color: var(--cream); }
-.track-card.solo .track-tagline { color: rgba(254, 250, 241, 0.85); opacity: 1; }
-.track-card.solo .track-price-block { border-color: rgba(184, 147, 90, 0.3); }
-.track-card.solo .track-price { color: var(--gold-light); }
-.track-card.solo .track-cap { color: rgba(254, 250, 241, 0.7); opacity: 1; }
-.track-card.solo .track-includes li { color: rgba(254, 250, 241, 0.92); }
-.track-card.solo .track-includes li::before { color: var(--gold-light); }
-.track-card.solo .track-includes li.highlight { color: var(--cream); }
-.track-card.solo .track-cta { background: var(--gold); color: var(--navy); }
-.track-card.solo .track-cta:hover { background: var(--cream); }
-.track-cta-secondary {
-  display: block;
-  text-align: center;
-  padding: 16px 24px;
-  background: transparent;
-  color: var(--gold-light);
-  text-decoration: none;
-  font-family: 'Bebas Neue';
-  letter-spacing: 0.2em;
-  font-size: 13px;
-  border: 1px solid var(--gold);
-  margin-top: 12px;
-  transition: all 0.3s;
-}
-.track-cta-secondary:hover { background: rgba(184, 147, 90, 0.15); color: var(--cream); }
-.track-price-sub {
-  font-family: 'Cormorant Garamond';
-  font-style: italic;
-  font-size: 14px;
-  color: rgba(254, 250, 241, 0.78);
-  margin-top: 10px;
-  line-height: 1.5;
-}
-
-/* ─────── WHAT'S DIFFERENT ─────── */
-.different {
-  position: relative;
-  padding: 100px 6%;
-  background: var(--navy-deep);
-  color: var(--cream);
-  overflow: hidden;
-}
-.different-bg {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  opacity: 0.32;
-  z-index: 0;
-}
-.different-overlay {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(135deg, rgba(15, 27, 61, 0.85), rgba(15, 27, 61, 0.95));
-  z-index: 1;
-}
-.different-content {
-  position: relative;
-  z-index: 2;
-  max-width: 1100px;
-  margin: 0 auto;
-}
-.different-header {
-  text-align: center;
-  margin-bottom: 60px;
-}
-.different-kicker {
-  font-family: 'Cormorant Garamond';
-  font-style: italic;
-  font-size: 18px;
-  color: var(--gold-light);
-  margin-bottom: 20px;
-}
-.different h2 {
-  font-size: clamp(36px, 9vw, 60px);
-  color: var(--cream);
-  line-height: 1.05;
-}
-.different h2 .em {
-  font-family: 'Cormorant Garamond', serif;
-  font-style: italic;
-  font-weight: 300;
-  color: var(--gold-light);
-  text-transform: lowercase;
-}
-
-.diff-points {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 28px;
-}
-.diff-point {
-  padding: 28px 24px;
-  border: 1px solid rgba(184, 147, 90, 0.3);
-  background: rgba(15, 27, 61, 0.4);
-}
-.diff-point-num {
-  font-family: 'Cormorant Garamond';
-  font-style: italic;
-  font-size: 42px;
-  color: var(--gold);
-  line-height: 1;
-  margin-bottom: 16px;
-}
-.diff-point h3 {
-  font-family: 'Bebas Neue';
-  font-size: 22px;
-  color: var(--cream);
-  margin-bottom: 14px;
-  line-height: 1.1;
-  letter-spacing: 0.04em;
-}
-.diff-point p {
-  font-size: 14px;
-  line-height: 1.7;
-  color: rgba(254, 250, 241, 0.85);
-  font-weight: 300;
-}
-
-/* ─────── APPLICATION PROCESS ─────── */
-.process {
-  padding: 100px 5%;
-  background: var(--cream);
-}
-.process-steps {
-  max-width: 880px;
-  margin: 0 auto;
-  display: flex;
-  flex-direction: column;
-  gap: 32px;
-}
-.process-step {
-  display: grid;
-  grid-template-columns: 80px 1fr;
-  gap: 20px;
-  align-items: start;
-  padding-bottom: 32px;
-  border-bottom: 1px solid rgba(26, 43, 92, 0.12);
-}
-.process-step:last-child { border-bottom: none; padding-bottom: 0; }
-
-.process-num {
-  font-family: 'Bebas Neue';
-  font-size: 56px;
-  color: var(--gold);
-  line-height: 0.9;
-  text-align: center;
-}
-.process-text h3 {
-  font-family: 'Bebas Neue';
-  font-size: 22px;
-  color: var(--navy);
-  margin-bottom: 8px;
-  letter-spacing: 0.04em;
-}
-.process-text p {
-  font-size: 14px;
-  line-height: 1.7;
-  color: var(--charcoal);
-}
-
-/* ─────── FAQ ─────── */
-.faq {
-  padding: 100px 5%;
-  background: var(--ivory);
-}
-.faq-wrap { max-width: 820px; margin: 0 auto; }
-.faq-item { border-bottom: 1px solid rgba(26, 43, 92, 0.18); padding: 22px 0; cursor: pointer; }
-.faq-question {
-  font-family: 'Bebas Neue';
-  font-size: 18px;
-  color: var(--navy);
-  letter-spacing: 0.04em;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 16px;
-}
-.faq-toggle {
-  font-family: 'Inter';
-  font-size: 22px;
-  font-weight: 300;
-  color: var(--sage-deep);
-  transition: transform 0.4s;
-  flex-shrink: 0;
-}
-.faq-item.open .faq-toggle { transform: rotate(45deg); }
-.faq-answer {
-  max-height: 0;
-  overflow: hidden;
-  transition: max-height 0.5s, padding 0.3s;
-  font-size: 14px;
-  line-height: 1.7;
-  color: var(--charcoal);
-}
-.faq-item.open .faq-answer { max-height: 360px; padding-top: 14px; }
-
-/* ─────── FINAL CTA ─────── */
-.final-cta {
-  padding: 120px 6%;
-  background: var(--navy-deep);
-  color: var(--cream);
-  text-align: center;
-  position: relative;
-  overflow: hidden;
-}
-.final-cta::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(ellipse at center, rgba(184, 147, 90, 0.18), transparent 60%);
-  z-index: 0;
-}
-.final-cta-inner { position: relative; z-index: 1; max-width: 800px; margin: 0 auto; }
-.final-cta-kicker {
-  font-family: 'Bebas Neue';
-  font-size: 11px;
-  letter-spacing: 0.3em;
-  color: var(--gold-light);
-  margin-bottom: 24px;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 10px 18px;
-  border: 1px solid rgba(184, 147, 90, 0.4);
-}
-.final-cta-kicker::before {
-  content: "";
-  width: 8px; height: 8px;
-  border-radius: 50%;
-  background: var(--gold);
-  animation: pulse 2s infinite;
-}
-.final-cta h2 {
-  font-size: clamp(36px, 10vw, 60px);
-  color: var(--cream);
-  line-height: 1.05;
-  margin-bottom: 16px;
-}
-.final-cta h2 .em {
-  font-family: 'Cormorant Garamond';
-  font-style: italic;
-  font-weight: 300;
-  color: var(--gold-light);
-  text-transform: lowercase;
-}
-.final-cta-italic {
-  font-family: 'Cormorant Garamond';
-  font-style: italic;
-  font-size: 18px;
-  color: var(--gold-light);
-  margin-bottom: 36px;
-}
-.final-cta-sub {
-  font-size: 16px;
-  color: rgba(254, 250, 241, 0.8);
-  margin-bottom: 40px;
-  font-weight: 300;
-  line-height: 1.7;
-}
-.final-cta-sub strong {
-  color: var(--gold-light);
-  font-weight: 500;
-}
-.btn-cream {
-  background: var(--cream);
-  color: var(--navy);
-}
-.btn-cream:hover {
-  background: white;
-  box-shadow: 0 14px 32px rgba(245, 235, 214, 0.3);
-}
-.btn-outline {
-  background: transparent;
-  color: var(--gold-light);
-  border: 1px solid var(--gold);
-}
-.btn-outline:hover {
-  background: rgba(184, 147, 90, 0.15);
-  color: var(--cream);
-  box-shadow: none;
-}
-.cta-buttons {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 16px;
-  justify-content: center;
-}
-
-/* ─────── FOOTER ─────── */
-footer {
-  background: var(--navy-deep);
-  color: var(--cream);
-  padding: 64px 5% 32px;
-  border-top: 1px solid rgba(184, 147, 90, 0.2);
-}
-.footer-top { max-width: 1240px; margin: 0 auto 32px; text-align: center; }
-.footer-logo img { height: 56px; width: auto; margin: 0 auto; }
-.footer-tag {
-  font-family: 'Inter';
-  font-size: 11px;
-  letter-spacing: 0.3em;
-  text-transform: uppercase;
-  color: rgba(254, 250, 241, 0.5);
-  margin-top: 10px;
-}
-.footer-cols {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 36px;
-  max-width: 1240px;
-  margin: 40px auto;
-  padding-top: 40px;
-  border-top: 1px solid rgba(254, 250, 241, 0.1);
-  text-align: center;
-}
-.footer-col h4 {
-  font-family: 'Bebas Neue';
-  font-size: 12px;
-  letter-spacing: 0.3em;
-  color: var(--gold-light);
-  margin-bottom: 18px;
-}
-.footer-col a {
-  display: block;
-  color: rgba(254, 250, 241, 0.7);
-  text-decoration: none;
-  font-size: 13px;
-  margin-bottom: 10px;
-  font-weight: 300;
-  transition: color 0.3s;
-}
-.footer-col a:hover { color: var(--gold-light); }
-.footer-bottom {
-  max-width: 1240px;
-  margin: 0 auto;
-  padding-top: 24px;
-  border-top: 1px solid rgba(254, 250, 241, 0.1);
-  text-align: center;
-}
-.copyright {
-  font-size: 11px;
-  color: rgba(254, 250, 241, 0.5);
-  margin-bottom: 14px;
-  letter-spacing: 0.05em;
-}
-.disclaimer {
-  font-family: 'Bebas Neue';
-  font-size: 10px;
-  color: rgba(254, 250, 241, 0.6);
-  letter-spacing: 0.18em;
-  line-height: 1.7;
-  max-width: 900px;
-  margin: 0 auto;
-}
-
-/* ═══════ TABLET ═══════ */
-@media (min-width: 700px) {
-  nav { padding: 14px 5%; }
-  .nav-logo img { height: 48px; }
-  .nav-links { display: flex; }
-  .nav-toggle { display: none; }
-
-  .hero {
-    padding: 80px 6% 80px;
-    display: grid;
-    grid-template-columns: 1.1fr 1fr;
-    gap: 64px;
-    align-items: center;
-  }
-  .hero h1 { font-size: clamp(54px, 7vw, 80px); }
-  .hero-body { font-size: 17px; max-width: 480px; }
-
-  .readings { padding: 130px 5%; }
-  .reading-cards { grid-template-columns: repeat(3, 1fr); align-items: stretch; }
-
-  .who { padding: 130px 5%; }
-  .who-cards { grid-template-columns: repeat(3, 1fr); }
-
-  .curriculum { padding: 130px 5%; }
-  .curriculum-grid { grid-template-columns: repeat(2, 1fr); gap: 20px; }
-
-  .tracks { padding: 130px 5%; }
-  .tracks-grid { grid-template-columns: repeat(3, 1fr); gap: 20px; align-items: stretch; }
-
-  .different { padding: 130px 6%; }
-  .diff-points { grid-template-columns: repeat(3, 1fr); gap: 24px; }
-
-  .process { padding: 130px 5%; }
-  .process-step { grid-template-columns: 100px 1fr; gap: 32px; }
-  .process-num { font-size: 72px; }
-
-  .faq { padding: 130px 5%; }
-  .faq-question { font-size: 20px; }
-
-  .final-cta { padding: 150px 5%; }
-
-  footer { padding: 80px 5% 40px; }
-  .footer-top { text-align: left; }
-  .footer-logo img { margin: 0; }
-  .footer-cols { grid-template-columns: repeat(3, 1fr); gap: 48px; text-align: left; }
-}
-
-/* ═══════ DESKTOP ═══════ */
-@media (min-width: 1024px) {
-  nav { padding: 16px 5%; }
-  .nav-logo img { height: 52px; }
-  .nav-links { gap: 42px; font-size: 14px; }
-
-  .hero {
-    padding: 100px 6% 100px;
-    grid-template-columns: 1.15fr 1fr;
-    gap: 80px;
-    position: relative;
-  }
-  .hero h1 { font-size: clamp(64px, 7vw, 96px); }
-  .hero-body { font-size: 18px; }
-
-  .curriculum-grid { grid-template-columns: repeat(2, 1fr); gap: 20px; }
-
-  .track-name { font-size: 38px; }
-  .track-price { font-size: 64px; }
-
-  .different { padding: 160px 8%; }
-
-  .final-cta { padding: 180px 5%; }
-}
-
-@keyframes fadeUp {
-  from { opacity: 0; transform: translateY(40px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-.hero-text { animation: fadeUp 1s ease-out; }
+/* Layout: dark iris hero, readings on cream, gift band, academy on deep navy, FAQ, closing CTA. */
+:root{
+  --cream:#FBF6E9; --cream-deep:#F5EBD6; --ivory:#FEFAF1; --line:#E6D7B8;
+  --navy:#1A2B5C; --night:#0F1B3D; --ink:#0A1430;
+  --gold:#B8935A; --gold-light:#D4B68A; --gold-ink:#7E6033;
+  --sage:#4F8770; --sage-light:#9CC7B0; --text:#3A4256; --muted:#6A7180;
+  --display:'Cormorant Garamond', Georgia, serif;
+  --label:'Bebas Neue', 'Arial Narrow', sans-serif;
+  --body:'Inter', -apple-system, 'Segoe UI', sans-serif;
+  --wrap:1200px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--body);background:var(--cream);color:var(--text);line-height:1.65;font-weight:400;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.kicker{font-family:var(--label);letter-spacing:.32em;font-size:15px;color:var(--gold-ink)}
+h1,h2,h3{font-family:var(--display);font-weight:500;color:var(--navy);line-height:1.05;text-wrap:balance}
+h2{font-size:clamp(40px,5.4vw,64px)}
+h2 em,h1 em{font-style:italic;color:var(--sage)}
+.lead{font-size:18px;color:var(--text);max-width:60ch}
+:focus-visible{outline:3px solid var(--sage);outline-offset:3px;border-radius:4px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--label);letter-spacing:.22em;font-size:16px;text-decoration:none;padding:18px 30px;border-radius:2px;border:1.5px solid transparent;transition:background .25s,color .25s,border-color .25s,transform .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:var(--gold);color:var(--ink)}
+.btn-gold:hover{background:var(--gold-light)}
+.btn-ghost{border-color:rgba(212,182,138,.6);color:var(--cream)}
+.btn-ghost:hover{border-color:var(--gold-light);color:var(--gold-light)}
+.btn-navy{background:var(--navy);color:var(--cream)}
+.btn-navy:hover{background:var(--night)}
+.btn-line{border-color:var(--navy);color:var(--navy)}
+.btn-line:hover{background:var(--navy);color:var(--cream)}
+
+/* amazon bar */
+.amazon-bar{background:var(--ink);text-align:center;padding:9px 16px;font-size:13px}
+.amazon-bar a{color:var(--cream);text-decoration:none;font-weight:500}
+.amazon-bar a span{color:var(--gold-light);text-decoration:underline;text-underline-offset:3px;margin-left:6px}
+.amazon-bar .ftc{display:block;font-size:10.5px;color:var(--gold);margin-top:2px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:50;background:rgba(15,27,61,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(212,182,138,.18)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:76px}
+nav .logo img{height:46px;width:auto}
+nav ul{display:flex;gap:34px;list-style:none}
+nav ul a{font-family:var(--label);letter-spacing:.24em;font-size:15px;color:var(--cream);text-decoration:none;opacity:.85}
+nav ul a:hover{opacity:1;color:var(--gold-light)}
+nav .btn{padding:12px 20px;font-size:14px}
+@media (max-width:860px){nav ul{display:none}}
+
+/* hero */
+.hero{position:relative;background:radial-gradient(110% 120% at 0% 0%,#1A2B5C 0%,#0F1B3D 55%,#0A1430 100%);color:var(--cream);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:60px;align-items:center;padding-block:96px 110px}
+.chip{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(212,182,138,.45);border-radius:40px;padding:8px 16px;font-family:var(--label);letter-spacing:.24em;font-size:13.5px;color:var(--gold-light);text-decoration:none}
+.chip i{width:7px;height:7px;border-radius:50%;background:var(--sage-light);box-shadow:0 0 0 4px rgba(156,199,176,.18)}
+.hero h1{color:var(--cream);font-size:clamp(52px,7.4vw,96px);margin:26px 0 22px;font-weight:500}
+.hero h1 em{color:var(--sage-light)}
+.hero p{color:#D9D5CA;font-size:18.5px;max-width:52ch}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+.proof{display:flex;flex-wrap:wrap;gap:12px 34px;margin-top:48px;padding-top:28px;border-top:1px solid rgba(212,182,138,.2)}
+.proof div{display:flex;flex-direction:column}
+.proof b{font-family:var(--display);font-weight:500;font-size:30px;color:var(--gold-light);line-height:1.1}
+.proof span{font-size:12.5px;color:#B9B6AE;letter-spacing:.04em}
+.orb{position:relative;aspect-ratio:1;max-width:520px;width:100%;justify-self:center}
+.orb::before,.orb::after{content:"";position:absolute;border-radius:50%;inset:-7%;border:1px solid rgba(212,182,138,.45)}
+.orb::after{inset:-16%;border-color:rgba(156,199,176,.18)}
+.orb img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:8px solid var(--ivory);box-shadow:0 40px 90px rgba(0,0,0,.5)}
+.orb .tag{position:absolute;left:-6%;bottom:8%;background:var(--ivory);color:var(--navy);border-radius:10px;padding:14px 18px;box-shadow:0 20px 40px rgba(0,0,0,.3);max-width:240px}
+.orb .tag b{display:block;font-family:var(--label);letter-spacing:.2em;font-size:13px;color:var(--gold-ink);font-weight:400}
+.orb .tag span{font-family:var(--display);font-size:20px;line-height:1.2}
+@media (max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr);padding-block:64px 80px}.orb{max-width:360px;margin-top:20px}.orb .tag{left:0}}
+
+/* section shells */
+section{padding-block:110px}
+.head{display:flex;flex-direction:column;gap:14px;margin-bottom:56px}
+.head.center{align-items:center;text-align:center}
+.head.center .lead{margin:0 auto}
+
+/* readings */
+.readings{background:var(--cream)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+@media (max-width:980px){.cards{grid-template-columns:minmax(0,1fr);max-width:560px;margin:0 auto}}
+.card{position:relative;background:var(--ivory);border:1px solid var(--line);border-radius:4px;padding:38px 34px 34px;display:flex;flex-direction:column;gap:14px;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-4px);box-shadow:0 22px 44px rgba(15,27,61,.10)}
+.card .tier{font-family:var(--label);letter-spacing:.28em;font-size:13.5px;color:var(--sage)}
+.card h3{font-size:34px}
+.card .price{font-family:var(--display);font-size:46px;color:var(--gold-ink);line-height:1;font-variant-numeric:lining-nums}
+.card .price s{font-size:24px;color:#B9AE98;margin-right:8px}
+.card p{font-size:15.5px;flex:1}
+.card ul{list-style:none;display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--muted);margin-bottom:6px}
+.card ul li::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:10px;vertical-align:middle}
+.card .btn{width:100%;margin-top:8px}
+.card.feature{background:var(--navy);border-color:var(--navy);color:#E2DED3}
+.card.feature h3{color:var(--cream)}
+.card.feature .tier{color:var(--sage-light)}
+.card.feature .price{color:var(--gold-light)}
+.card.feature ul{color:#B9B6AE}
+.card.feature .ribbon{position:absolute;top:-1px;right:28px;background:var(--gold);color:var(--ink);font-family:var(--label);letter-spacing:.2em;font-size:12.5px;padding:7px 12px}
+.card.sold{opacity:.78}
+.card.sold .price{color:#B9AE98}
+.soldbtn{display:flex;align-items:center;justify-content:center;width:100%;margin-top:8px;padding:18px;background:#E4DCCB;color:#6F6756;font-family:var(--label);letter-spacing:.22em;font-size:16px;border-radius:2px;cursor:default}
+
+/* follow-up band */
+.followup{margin-top:26px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:28px;align-items:center;background:var(--cream-deep);border:1px solid var(--line);border-left:4px solid var(--sage);border-radius:4px;padding:28px 32px}
+.followup .badge{font-family:var(--label);letter-spacing:.24em;font-size:13px;color:var(--cream);background:var(--sage);padding:8px 12px;border-radius:2px;white-space:nowrap}
+.followup h3{font-size:28px;margin-bottom:4px}
+.followup p{font-size:15px}
+.followup small{display:block;font-size:12.5px;color:var(--muted);margin-top:6px}
+@media (max-width:860px){.followup{grid-template-columns:minmax(0,1fr)}.followup .btn{width:100%}}
+
+/* gift */
+.gift{background:var(--cream-deep);border-block:1px solid var(--line)}
+.gift .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:70px;align-items:center}
+.gift-art{position:relative}
+.gift-art img{border-radius:18px;box-shadow:0 40px 80px rgba(15,27,61,.28);transform:rotate(-3deg)}
+.gift-art::before{content:"";position:absolute;inset:8% -4% -6% 6%;border:1px solid var(--gold);border-radius:18px;transform:rotate(2deg)}
+.gift ul{list-style:none;display:grid;gap:12px;margin:26px 0 34px}
+.gift li{display:flex;gap:14px;align-items:flex-start;font-size:16px}
+.gift li b{font-family:var(--label);letter-spacing:.18em;font-weight:400;color:var(--gold-ink);font-size:14px;min-width:118px;white-space:nowrap;padding-top:2px}
+.gift .ctas{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.gift .redeem{font-size:14px;color:var(--muted)}
+.gift .redeem a{color:var(--sage);font-weight:600}
+@media (max-width:900px){.gift .wrap{grid-template-columns:minmax(0,1fr);gap:46px}}
+
+/* academy */
+.academy{background:var(--night);color:#D9D5CA;position:relative;overflow:hidden}
+.academy h2,.academy h3{color:var(--cream)}
+.academy h2 em{color:var(--sage-light)}
+.academy .kicker{color:var(--gold-light)}
+.academy .lead{color:#D9D5CA}
+.ac-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:70px;align-items:center}
+.ac-photo{position:relative}
+.ac-photo img{border-radius:4px;aspect-ratio:4/5;object-fit:cover;width:100%}
+.ac-photo .date{position:absolute;right:-18px;bottom:-18px;background:var(--gold);color:var(--ink);padding:20px 24px;border-radius:2px}
+.ac-photo .date b{display:block;font-family:var(--display);font-size:42px;line-height:1;font-weight:600;font-variant-numeric:lining-nums}
+.ac-photo .date span{font-family:var(--label);letter-spacing:.22em;font-size:13px}
+@media (max-width:900px){.ac-top{grid-template-columns:minmax(0,1fr)}.ac-photo .date{right:12px}}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:rgba(212,182,138,.22);margin-top:80px;border:1px solid rgba(212,182,138,.22)}
+.facts div{background:var(--night);padding:26px 22px}
+.facts b{display:block;font-family:var(--display);font-size:36px;color:var(--gold-light);font-weight:500;line-height:1.1}
+.facts span{font-size:13.5px}
+@media (max-width:760px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:90px}
+.who div{border-top:1px solid var(--gold);padding-top:22px}
+.who .n{font-family:var(--label);letter-spacing:.24em;color:var(--gold-light);font-size:14px}
+.who h3{font-size:30px;margin:8px 0 10px}
+.who p{font-size:15.5px}
+@media (max-width:860px){.who{grid-template-columns:minmax(0,1fr)}}
+
+/* different */
+.diff{background:var(--cream)}
+.diff-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:70px;align-items:start}
+.diff-list{display:grid;gap:30px}
+.diff-list .row{display:grid;grid-template-columns:56px minmax(0,1fr);gap:18px}
+.diff-list .n{font-family:var(--display);font-size:40px;color:var(--gold);line-height:1;font-style:italic}
+.diff-list h3{font-size:30px;margin-bottom:6px}
+.quote{margin-top:34px;padding-left:22px;border-left:2px solid var(--gold);font-family:var(--display);font-style:italic;font-size:24px;line-height:1.4;color:var(--navy)}
+.quote span{display:block;margin-top:10px;font-family:var(--label);font-style:normal;letter-spacing:.24em;font-size:13px;color:var(--gold-ink)}
+@media (max-width:900px){.diff-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* offer */
+.offer{background:var(--cream-deep);border-top:1px solid var(--line)}
+.offer-card{max-width:880px;margin:0 auto;background:var(--ivory);border:1px solid var(--line);border-radius:4px;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);overflow:hidden;box-shadow:0 30px 70px rgba(15,27,61,.10)}
+.offer-card .l{padding:46px 44px}
+.offer-card .r{background:var(--navy);color:#E2DED3;padding:46px 44px;display:flex;flex-direction:column;gap:12px}
+.offer-card h3{font-size:40px;margin:8px 0 10px}
+.offer-card ul{list-style:none;display:grid;gap:10px;margin-top:20px}
+.offer-card li{display:flex;gap:12px;font-size:15px}
+.offer-card li::before{content:"✓";color:var(--sage);font-weight:600}
+.offer-card .r .kicker{color:var(--gold-light)}
+.offer-card .big{font-family:var(--display);font-size:62px;color:var(--cream);line-height:1;font-variant-numeric:lining-nums}
+.offer-card .r p{font-size:14px;color:#B9B6AE}
+.offer-card .r .btn{width:100%}
+.offer-card .seats{font-family:var(--label);letter-spacing:.2em;color:var(--gold-light);font-size:14px;margin-top:auto;padding-top:10px}
+@media (max-width:800px){.offer-card{grid-template-columns:minmax(0,1fr)}}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:70px}
+.steps div{background:var(--ivory);border:1px solid var(--line);border-radius:4px;padding:26px 24px}
+.steps .n{font-family:var(--label);letter-spacing:.24em;color:var(--sage);font-size:14px}
+.steps h3{font-size:26px;margin:6px 0 8px}
+.steps p{font-size:14.5px}
+@media (max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.steps{grid-template-columns:minmax(0,1fr)}}
+
+/* faq */
+.faq{background:var(--cream)}
+.faq-list{max-width:820px;margin:0 auto;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:24px 4px;font-family:var(--display);font-size:24px;color:var(--navy)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--body);font-size:22px;color:var(--gold);transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 4px 24px;font-size:15.5px;max-width:68ch}
+
+/* closing */
+.close{background:radial-gradient(120% 140% at 100% 0%,#1A2B5C 0%,#0F1B3D 60%,#0A1430 100%);color:#D9D5CA;text-align:center}
+.close h2{color:var(--cream)}
+.close h2 em{color:var(--sage-light)}
+.close p{max-width:56ch;margin:18px auto 0}
+.close .ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:36px}
+
+footer{background:var(--ink);color:#B9B6AE;padding-block:70px 40px;font-size:14px}
+.ft{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(2,minmax(0,1fr));gap:40px}
+.ft img{height:58px;width:auto;margin-bottom:14px}
+.ft h4{font-family:var(--label);letter-spacing:.26em;font-weight:400;color:var(--gold-light);font-size:14px;margin-bottom:12px}
+.ft a{display:block;color:#D9D5CA;text-decoration:none;margin-bottom:8px}
+.ft a:hover{color:var(--gold-light)}
+.fb{margin-top:50px;padding-top:24px;border-top:1px solid rgba(212,182,138,.16);display:flex;flex-direction:column;gap:8px;font-size:12px}
+@media (max-width:760px){.ft{grid-template-columns:minmax(0,1fr)}}
+
+@media (prefers-reduced-motion:no-preference){
+  .hero .copy>*{animation:rise .9s ease-out both}
+  .hero .copy>*:nth-child(2){animation-delay:.08s}
+  .hero .copy>*:nth-child(3){animation-delay:.16s}
+  .hero .copy>*:nth-child(4){animation-delay:.24s}
+  .hero .copy>*:nth-child(5){animation-delay:.32s}
+  .orb{animation:fade 1.2s ease-out both .2s}
+}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
 
-<!-- ────── AMAZON STOREFRONT BAR ────── -->
+<!-- AMAZON STOREFRONT BAR -->
 <div class="amazon-bar">
-  <a href="https://www.amazon.com/shop/healingeyes" target="_blank" rel="noopener sponsored">
-    🛍️ Shop Samantha's Holistic Picks on Amazon <span class="shop-arrow">Browse the storefront →</span>
-  </a>
+  <a href="https://www.amazon.com/shop/healingeyes" target="_blank" rel="noopener sponsored">🛍️ Shop Samantha's Holistic Picks on Amazon<span>Browse the storefront →</span></a>
   <span class="ftc">As an Amazon Associate, Healing Eyes earns from qualifying purchases.</span>
 </div>
 
-<!-- ────── NAV ────── -->
+<!-- NAV -->
 <nav>
-  <div class="nav-logo"><img src="assets/logo-navy.png" alt="Healing Eyes"></div>
-  <ul class="nav-links">
-    <li><a href="#readings">Readings</a></li>
-    <li><a href="#enroll">The Academy</a></li>
-  </ul>
-  <a href="#readings" class="nav-cta">Get a Reading</a>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Healing Eyes home"><img src="assets/logo-white.png" alt="Healing Eyes"></a>
+    <ul>
+      <li><a href="#readings">Readings</a></li>
+      <li><a href="#gift">Gift Cards</a></li>
+      <li><a href="#academy">The Academy</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <a href="#readings" class="btn btn-gold">Get a Reading</a>
+  </div>
 </nav>
 
-<!-- ────── THE READINGS (leads the page) ────── -->
-<section class="readings" id="top">
-  <div style="text-align:center">
-    <a href="#enroll" class="cohort-banner" style="text-decoration:none">NEXT COHORT · BEGINS NOVEMBER 8, 2026 · ONLY 10 SEATS</a>
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="copy">
+      <a class="chip" href="#academy"><i></i>Next Academy cohort begins January 4, 2027</a>
+      <h1>Everything your eyes <em>reveal.</em></h1>
+      <p>Samantha McGee is an iridologist and sclerologist who reads the iris and the whites of the eye together, by hand. Fully virtual, for people around the world.</p>
+      <div class="ctas">
+        <a href="#readings" class="btn btn-gold">Get a Reading</a>
+        <a href="#academy" class="btn btn-ghost">Join the Academy</a>
+      </div>
+      <div class="proof">
+        <div><b>5 years</b><span>of practice</span></div>
+        <div><b>Thousands</b><span>of readings</span></div>
+        <div><b>Iris + Sclera</b><span>read together</span></div>
+      </div>
+    </div>
+    <div class="orb">
+      <img src="assets/iris-bio-bg.jpg" alt="Close-up of a human iris with amber and blue fibers">
+      <div class="tag"><b>Read by hand</b><span>Every reading is done personally by Samantha.</span></div>
+    </div>
   </div>
+</header>
 
-  <div class="section-header">
-    <div class="section-kicker">Real Eyes, Real Readings</div>
-    <h2>Start with <span class="em">your</span> eyes.</h2>
-    <p>Have Samantha read what your eyes have been saying, personally, by hand.</p>
-  </div>
-  <p class="who-intro">
-    Three ways to work with Samantha directly, from a quick written snapshot to an hour together, live. Fully virtual, no travel required. Every reading draws on five years of practice and thousands of readings for people around the world.
-  </p>
-  <div class="reading-cards">
-
-    <!-- MINI IRIS SNAPSHOT -->
-    <div class="reading-card">
-      <div class="reading-tier">QUICK INSIGHT</div>
-      <div class="reading-name">Mini Iris Snapshot</div>
-      <div class="reading-price">$37</div>
-      <div class="reading-desc">Send your eye photos and Samantha reads them personally, then sends back a written snapshot of what she sees. The fastest way to get real eyes on yours.</div>
-      <a href="https://link.fastpaydirect.com/payment-link/6a3ed0f4390a6e280643ad5f" class="track-cta">Get Your Snapshot</a>
+<!-- READINGS -->
+<section class="readings" id="readings">
+  <div class="wrap">
+    <div class="head center">
+      <span class="kicker">Real Eyes, Real Readings</span>
+      <h2>Start with <em>your</em> eyes.</h2>
+      <p class="lead">From a quick written snapshot to an hour together, live. Every reading draws on five years of practice and thousands of readings for people around the world.</p>
     </div>
 
-    <!-- PERSONALIZED VIDEO REPORT -->
-    <div class="reading-card is-sold-out">
-      <div class="reading-tier">DEEP PERSONAL READING</div>
-      <div class="reading-name">Personalized Video Report</div>
-      <div class="reading-price"><span class="was">$200</span>$150</div>
-      <div class="reading-desc">Samantha records a full video walking through your iris in detail: color, fibers, markers, and what they reveal. Watch it back as many times as you need.</div>
-      <span class="track-cta sold-out" aria-disabled="true">Sold Out</span>
+    <div class="cards">
+      <!-- MINI IRIS SNAPSHOT -->
+      <article class="card">
+        <span class="tier">Quick Insight</span>
+        <h3>Mini Iris Snapshot</h3>
+        <div class="price">$37</div>
+        <p>Send your eye photos and Samantha reads them personally, then sends back a written snapshot of what she sees. The fastest way to get real eyes on yours.</p>
+        <ul><li>Written by hand</li><li>Delivered by email</li></ul>
+        <a href="https://link.fastpaydirect.com/payment-link/6a3ed0f4390a6e280643ad5f" class="btn btn-navy">Get Your Snapshot</a>
+      </article>
+
+      <!-- LIVE 1-ON-1 SESSION -->
+      <article class="card feature">
+        <span class="ribbon">Most Personal</span>
+        <span class="tier">Face to Face</span>
+        <h3>Live 1-on-1 Session</h3>
+        <div class="price">$250</div>
+        <p>Sit with Samantha live and go through your eyes together, in real time. Ask anything. Pick a time from her current availability.</p>
+        <ul><li>One hour on Google Meet</li><li>Iris and sclera, together</li></ul>
+        <a href="https://api.leadconnectorhq.com/widget/booking/LOIVH1mxp0kgW6KzYgq8" class="btn btn-gold">Book Your Session</a>
+      </article>
+
+      <!-- PERSONALIZED VIDEO REPORT -->
+      <article class="card">
+        <span class="tier">Deep Personal Reading</span>
+        <h3>Personalized Video Report</h3>
+        <div class="price"><s>$200</s>$150</div>
+        <p>Samantha records a full video walking through your iris in detail: color, fibers, markers, and what they reveal. Watch it back as many times as you need.</p>
+        <ul><li>Recorded by Samantha</li><li>Yours to keep</li></ul>
+        <a href="https://link.fastpaydirect.com/payment-link/6a3ed133390a6e280643ad61" class="btn btn-navy">Book Your Report</a>
+      </article>
     </div>
 
-    <!-- LIVE 1-ON-1 SESSION -->
-    <div class="reading-card featured">
-      <div class="reading-tier">FACE TO FACE</div>
-      <div class="reading-name">Live 1-on-1 Session</div>
-      <div class="reading-price">$250</div>
-      <div class="reading-desc">Sit with Samantha live and go through your eyes together, in real time. Ask anything. Pick a time from her current availability.</div>
-      <a href="https://api.leadconnectorhq.com/widget/booking/LOIVH1mxp0kgW6KzYgq8" class="track-cta">Book Your Session</a>
+    <!-- FOLLOW-UP SESSION (returning 1-on-1 clients only) -->
+    <div class="followup" id="follow-up">
+      <span class="badge">1-on-1 Clients Only</span>
+      <div>
+        <h3>Follow-Up Session</h3>
+        <p>Already had a Live 1-on-1 with Samantha? Come back for 30 minutes to go over what's changed, ask your questions, and adjust your support plan.</p>
+        <small>Available only to clients who have completed a Live 1-on-1 Session.</small>
+      </div>
+      <a href="https://link.fastpaydirect.com/payment-link/6b0f0fa721a48a3872d2b042" class="btn btn-line" data-link="follow-up">Book Your Follow-Up</a>
     </div>
-
   </div>
 </section>
 
-<div style="background:var(--cream);padding:0 5% 40px">
-  <!-- ACADEMY STRIP -->
-  <div class="academy-strip">
+<!-- GIFT CARDS -->
+<section class="gift" id="gift">
+  <div class="wrap">
+    <div class="gift-art"><img src="assets/gift-card.jpg" alt="Healing Eyes gift card in navy and gold with a close-up iris"></div>
     <div>
-      <div class="academy-strip-kicker">The Healing Eyes Academy</div>
-      <div class="academy-strip-title">Want the full eight-week training?</div>
-      <div class="academy-strip-meta">Starts <b>Nov 8</b> · Only 10 seats</div>
-    </div>
-    <a href="#enroll" class="academy-strip-btn">Enroll Now</a>
-  </div>
-</div>
-
-<!-- ────── ACADEMY ────── -->
-<section class="hero">
-  <div class="hero-text">
-    <div class="cohort-banner">NEXT COHORT · BEGINS NOVEMBER 8, 2026 · ONLY 10 SEATS</div>
-    <div class="hero-kicker">THE HEALING EYES ACADEMY</div>
-    <h1>
-      Learn to Read Eyes<br>at Depth.
-      <span class="accent">eight weeks. live. real work.</span>
-    </h1>
-    <p class="hero-body">
-      The complete iridology training. Eight weeks of live weekly sessions with Samantha, a physical book and welcome package mailed to you, drip-released materials each week, and direct access throughout the cohort. The next cohort begins November 8, 2026.
-    </p>
-    <a href="#enroll" class="btn">Enroll Now</a>
-  </div>
-  <div>
-    <div class="hero-image-wrap">
-      <img class="hero-image" src="assets/foundation-hero.jpg" alt="Iridology study journal with handwritten notes and framed iris photograph">
-    </div>
-  </div>
-</section>
-
-<!-- ────── WHO THIS IS FOR ────── -->
-<section class="who">
-  <div class="section-header">
-    <div class="section-kicker">Who This Is For</div>
-    <h2>Built for <span class="em">serious</span> students.</h2>
-    <p>This isn't a casual course. It's an iridology training.</p>
-  </div>
-  <p class="who-intro">
-    The Academy isn't for the casually curious. It's for people who want to do this work: read eyes, support clients, build a practice. This is for you if any of these sound like you:
-  </p>
-  <div class="who-cards">
-    <div class="who-card">
-      <div class="who-card-num">01</div>
-      <h3>Future Iridologists</h3>
-      <p>You want to read eyes professionally. Build your own practice. Charge for readings. The Academy is your foundation.</p>
-    </div>
-    <div class="who-card">
-      <div class="who-card-num">02</div>
-      <h3>Holistic Professionals</h3>
-      <p>You're a coach, herbalist, or wellness professional adding iridology to your toolkit. The Academy integrates iridology into work you're already doing.</p>
-    </div>
-    <div class="who-card">
-      <div class="who-card-num">03</div>
-      <h3>Lifelong Learners</h3>
-      <p>You're not pursuing a career, but you want depth. You don't want to settle for fragmented free content. You want to actually master this.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ────── THE OFFER ────── -->
-<section class="tracks" id="enroll">
-  <div class="section-header">
-    <div class="section-kicker">The Cohort</div>
-    <h2>One Cohort.<br><span class="em">one</span> methodology.</h2>
-    <p>Eight weeks, live, with Samantha. Ten seats only.</p>
-  </div>
-  <div class="offer-grid">
-
-    <!-- GROUP COHORT — SINGLE OFFER -->
-    <div class="track-card solo">
-      <div class="track-tier">THE HEALING EYES ACADEMY</div>
-      <div class="track-name">Group Cohort</div>
-      <div class="track-tagline">Eight weeks. Live. Community + weekly access to Samantha.</div>
-      <div class="track-price-block">
-        <div class="track-price">$3,000</div>
-        <div class="track-price-sub">Pay in full, or 3 monthly payments of $1,166.67 ($3,500 total).</div>
-      </div>
-      <ul class="track-includes">
-        <li class="highlight">Weekly live video call with Samantha (8 weeks)</li>
-        <li>Private member area open at enrollment</li>
-        <li>Growing video vault, every session recorded</li>
-        <li>Drip-released materials each week</li>
-        <li>Group chat with Samantha and your cohort</li>
-        <li>Physical book + welcome package mailed</li>
-        <li>Direct access to Samantha throughout</li>
+      <span class="kicker">Healing Eyes Gift Cards</span>
+      <h2 style="margin-top:14px">Give someone a <em>reading.</em></h2>
+      <p class="lead" style="margin-top:16px">The most personal gift you can give: Samantha reading their eyes, by hand. Good toward any reading or session.</p>
+      <ul>
+        <li><b>Any reading</b><span>Use it toward a Mini Iris Snapshot, a Video Report, or a Live 1-on-1 Session.</span></li>
+        <li><b>Sent for you</b><span>Delivered by email. Send it now or schedule it for the day you choose.</span></li>
+        <li><b>No rush</b><span>Your gift card doesn't expire.</span></li>
       </ul>
-      <a href="https://link.fastpaydirect.com/payment-link/6a247a0603b17c94f5714ed5" class="track-cta">Pay in Full: $3,000</a>
-      <a href="https://link.fastpaydirect.com/payment-link/6a2487ef71a0aa761e463603" class="track-cta-secondary">Or 3 Payments of $1,166.67</a>
-    </div>
-
-  </div>
-</section>
-
-<!-- ────── WHAT'S DIFFERENT ────── -->
-<section class="different">
-  <img class="different-bg" src="assets/iris-bio-bg.jpg" alt="">
-  <div class="different-overlay"></div>
-  <div class="different-content">
-    <div class="different-header">
-      <div class="different-kicker">what makes this different</div>
-      <h2>This is not <span class="em">another iridology</span> course.</h2>
-    </div>
-    <div class="diff-points">
-      <div class="diff-point">
-        <div class="diff-point-num">01.</div>
-        <h3>Sclerology Integrated</h3>
-        <p>Most iridology programs ignore sclerology entirely. The Academy teaches you to read the iris AND the sclera together, Samantha's actual methodology.</p>
-      </div>
-      <div class="diff-point">
-        <div class="diff-point-num">02.</div>
-        <h3>Real Client Photography</h3>
-        <p>Every example, every case study, every demonstration uses real client eyes. Not stock photos. Not stylized illustrations. The work, as it actually appears.</p>
-      </div>
-      <div class="diff-point">
-        <div class="diff-point-num">03.</div>
-        <h3>Build Your Own Methodology</h3>
-        <p>Samantha doesn't want clones. The Academy teaches you the principles so you can develop your own approach, the way she developed hers.</p>
+      <div class="ctas">
+        <a href="https://link.fastpaydirect.com/gift-card/6b0f121d710da10acf6c3d6f" class="btn btn-navy" data-link="gift-card">Give a Gift Card</a>
+        <span class="redeem">Have a gift card? <a href="#readings">Pick your reading</a> and enter your code at checkout.</span>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ────── WHEN YOU ENROLL ────── -->
-<section class="process">
-  <div class="section-header">
-    <div class="section-kicker">What Happens Next</div>
-    <h2>When you <span class="em">enroll.</span></h2>
-    <p>Four steps. No application. Your seat is secured the moment you check out.</p>
-  </div>
-  <div class="process-steps">
-    <div class="process-step">
-      <div class="process-num">01</div>
-      <div class="process-text">
-        <h3>You Enroll</h3>
-        <p>Pick pay-in-full or the 3-payment plan at checkout. Your seat is secured the moment payment goes through. No application, no waiting.</p>
+<!-- ACADEMY -->
+<section class="academy" id="academy">
+  <div class="wrap">
+    <div class="ac-top">
+      <div>
+        <span class="kicker">The Healing Eyes Academy</span>
+        <h2 style="margin:14px 0 20px">Learn to read eyes <em>at depth.</em></h2>
+        <p class="lead">The complete iridology and sclerology training. Eight weeks of live sessions with Samantha, a physical book and welcome package mailed to you, new materials every week, and direct access to her the whole way through.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:34px">
+          <a href="#enroll" class="btn btn-gold">Enroll Now</a>
+          <a href="#faq" class="btn btn-ghost">Questions</a>
+        </div>
+      </div>
+      <div class="ac-photo">
+        <img src="assets/foundation-hero.jpg" alt="Iridology study journal with handwritten notes and a framed iris photograph">
+        <div class="date"><b>Jan 4, 2027</b><span>Next cohort begins</span></div>
       </div>
     </div>
-    <div class="process-step">
-      <div class="process-num">02</div>
-      <div class="process-text">
-        <h3>Instant Access</h3>
-        <p>Your private member area opens immediately with a welcome and the full schedule. Every session is recorded into a growing video vault you keep access to.</p>
-      </div>
+
+    <div class="facts">
+      <div><b>8 weeks</b><span>Live with Samantha</span></div>
+      <div><b>10 seats</b><span>Per cohort, first come</span></div>
+      <div><b>Every call</b><span>Recorded to your vault</span></div>
+      <div><b>Mailed</b><span>Book and welcome package</span></div>
     </div>
-    <div class="process-step">
-      <div class="process-num">03</div>
-      <div class="process-text">
-        <h3>Your Package Ships</h3>
-        <p>Samantha collects your mailing address and sends your physical book and welcome package. It reaches you before week one.</p>
-      </div>
-    </div>
-    <div class="process-step">
-      <div class="process-num">04</div>
-      <div class="process-text">
-        <h3>The Cohort Begins</h3>
-        <p>The next cohort starts November 8, 2026. The first live call. Drip materials begin. The work begins.</p>
-      </div>
+
+    <div class="who">
+      <div><span class="n">For</span><h3>Future iridologists</h3><p>You want to read eyes professionally, build your own practice and charge for readings. The Academy is your foundation.</p></div>
+      <div><span class="n">For</span><h3>Holistic professionals</h3><p>You're a coach, herbalist or wellness professional adding iridology to work you already do.</p></div>
+      <div><span class="n">For</span><h3>Lifelong learners</h3><p>You're not chasing a career, but you want real depth instead of scattered free content.</p></div>
     </div>
   </div>
 </section>
 
-<!-- ────── FAQ ────── -->
-<section class="faq">
-  <div class="section-header">
-    <div class="section-kicker">Real Questions, Real Answers</div>
-    <h2>Before You Enroll</h2>
-    <p>Everything you'd want to ask before committing to the Academy.</p>
-  </div>
-  <div class="faq-wrap">
-    <div class="faq-item">
-      <div class="faq-question">When does the next cohort start, and what if I miss it? <span class="faq-toggle">+</span></div>
-      <div class="faq-answer">The next cohort begins November 8, 2026. Enrollment is open now. If you miss this cohort, the next will open later, but capacity is limited and seats fill first-come. There are only 10 seats.</div>
+<!-- WHAT'S DIFFERENT -->
+<section class="diff">
+  <div class="wrap diff-grid">
+    <div>
+      <span class="kicker">What Makes This Different</span>
+      <h2 style="margin-top:14px">Not another <em>iridology</em> course.</h2>
+      <p class="quote">The iris shows the foundation you were born with. The sclera shows what is happening in the body right now. The Academy teaches you to read both.</p>
     </div>
-    <div class="faq-item">
-      <div class="faq-question">What's the price, and can I pay over time? <span class="faq-toggle">+</span></div>
-      <div class="faq-answer">The Academy is $3,000 paid in full, or 3 monthly payments of $1,166.67 ($3,500 total). You choose at checkout. Your seat is secured the moment your first payment goes through.</div>
-    </div>
-    <div class="faq-item">
-      <div class="faq-question">What's your refund policy? <span class="faq-toggle">+</span></div>
-      <div class="faq-answer">You can request a full refund within 14 days of purchase, or any time before the first call on November 8, whichever comes first. After the cohort begins, all sales are final. If you're on the payment plan and cancel within the window, any payments already charged are refunded and future payments are stopped.</div>
-    </div>
-    <div class="faq-item">
-      <div class="faq-question">Do I need to have completed the Foundation Course first? <span class="faq-toggle">+</span></div>
-      <div class="faq-answer">No, the Foundation Course is not a prerequisite. The Academy starts from foundational principles and builds to advanced reading work. That said, if you've already completed the Foundation Course, you'll move through the early material faster.</div>
-    </div>
-    <div class="faq-item">
-      <div class="faq-question">What if I can't make a weekly call? <span class="faq-toggle">+</span></div>
-      <div class="faq-answer">Every live session is recorded into your private video vault the same day. If you miss one, the replay is waiting for you there. The vault keeps growing through the full eight weeks, so you'll never lose anything.</div>
+    <div class="diff-list">
+      <div class="row"><span class="n">i.</span><div><h3>Sclerology integrated</h3><p>Most iridology programs ignore sclerology entirely. The Academy teaches you to read the iris and the sclera together, Samantha's actual methodology.</p></div></div>
+      <div class="row"><span class="n">ii.</span><div><h3>Real client photography</h3><p>Every example, case study and demonstration uses real client eyes. Not stock photos or illustrations. The work as it actually appears.</p></div></div>
+      <div class="row"><span class="n">iii.</span><div><h3>Build your own method</h3><p>Samantha doesn't want clones. You learn the principles so you can develop your own approach, the way she developed hers.</p></div></div>
     </div>
   </div>
 </section>
 
-<!-- ────── FINAL CTA ────── -->
-<section class="final-cta">
-  <div class="final-cta-inner">
-    <div class="final-cta-kicker">NEXT COHORT · BEGINS NOVEMBER 8, 2026 · ONLY 10 SEATS</div>
-    <h2>Ready to <span class="em">do the work?</span></h2>
-    <div class="final-cta-italic">eight weeks, live, with Samantha. ten seats only.</div>
-    <p class="final-cta-sub">
-      The next cohort has <strong>only 10 seats.</strong> Enroll with pay-in-full or 3 monthly payments. Your seat is secured the moment you check out, and the cohort starts November 8.
-    </p>
-    <div class="cta-buttons">
-      <a href="https://link.fastpaydirect.com/payment-link/6a247a0603b17c94f5714ed5" class="btn btn-cream btn-large">Pay in Full: $3,000</a>
-      <a href="https://link.fastpaydirect.com/payment-link/6a2487ef71a0aa761e463603" class="btn btn-outline btn-large">3 Payments of $1,166.67</a>
+<!-- THE OFFER -->
+<section class="offer" id="enroll">
+  <div class="wrap">
+    <div class="head center">
+      <span class="kicker">The Cohort</span>
+      <h2>One cohort. <em>One</em> methodology.</h2>
+      <p class="lead">Eight weeks, live, with Samantha. Ten seats only.</p>
+    </div>
+    <div class="offer-card">
+      <div class="l">
+        <span class="kicker">The Healing Eyes Academy</span>
+        <h3>Group Cohort</h3>
+        <p>Eight weeks. Live. Community plus weekly access to Samantha.</p>
+        <ul>
+          <li><b>Weekly live video call with Samantha (8 weeks)</b></li>
+          <li>Private member area open at enrollment</li>
+          <li>Growing video vault, every session recorded</li>
+          <li>New materials released each week</li>
+          <li>Group chat with Samantha and your cohort</li>
+          <li>Physical book and welcome package mailed</li>
+          <li>Direct access to Samantha throughout</li>
+        </ul>
+      </div>
+      <div class="r">
+        <span class="kicker">Begins January 4, 2027</span>
+        <div class="big">$3,000</div>
+        <p>Pay in full, or 3 monthly payments of $1,166.67 ($3,500 total).</p>
+        <a href="https://link.fastpaydirect.com/payment-link/6a247a0603b17c94f5714ed5" class="btn btn-gold">Pay in Full: $3,000</a>
+        <a href="https://link.fastpaydirect.com/payment-link/6a2487ef71a0aa761e463603" class="btn btn-ghost">3 Payments of $1,166.67</a>
+        <span class="seats">Only 10 seats</span>
+      </div>
+    </div>
+
+    <div class="steps">
+      <div><span class="n">Step 01</span><h3>You enroll</h3><p>Pick pay in full or the 3-payment plan. Your seat is secured the moment payment goes through. No application.</p></div>
+      <div><span class="n">Step 02</span><h3>Instant access</h3><p>Your private member area opens right away with a welcome and the full schedule.</p></div>
+      <div><span class="n">Step 03</span><h3>Your package ships</h3><p>Samantha mails your physical book and welcome package so it reaches you before week one.</p></div>
+      <div><span class="n">Step 04</span><h3>We begin</h3><p>The cohort starts January 4, 2027 with the first live call. The work begins.</p></div>
     </div>
   </div>
 </section>
 
-<!-- ────── FOOTER ────── -->
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="head center">
+      <span class="kicker">Real Questions, Real Answers</span>
+      <h2>Before you <em>book.</em></h2>
+    </div>
+    <div class="faq-list">
+      <details><summary>Are readings done in person?</summary><p>No. Every reading is fully virtual. Mini Iris Snapshots and Video Reports are delivered by email, and live sessions happen on Google Meet, so you can work with Samantha from anywhere in the world.</p></details>
+      <details><summary>Who can book a Follow-Up Session?</summary><p>Follow-Up Sessions are only for clients who have already had a Live 1-on-1 Session with Samantha. If you haven't had one yet, start with a Live 1-on-1.</p></details>
+      <details><summary>How do gift cards work?</summary><p>Choose an amount, and the gift card is emailed to the person you're gifting, right away or on the date you pick. They pick their reading and enter the gift card code at checkout. It can be used toward any reading or session, and it doesn't expire.</p></details>
+      <details><summary>When does the next Academy cohort start?</summary><p>The next cohort begins January 4, 2027. Enrollment is open now. There are only 10 seats, and they fill first come, first served.</p></details>
+      <details><summary>Can I pay for the Academy over time?</summary><p>Yes. The Academy is $3,000 paid in full, or 3 monthly payments of $1,166.67 ($3,500 total). You choose at checkout, and your seat is secured with your first payment.</p></details>
+      <details><summary>What's the Academy refund policy?</summary><p>You can request a full refund within 14 days of purchase, or any time before the first call on January 4, 2027, whichever comes first. After the cohort begins, all sales are final. If you're on the payment plan and cancel within the window, any payments already charged are refunded and future payments are stopped.</p></details>
+      <details><summary>What if I miss a live Academy call?</summary><p>Every live session is recorded into your private video vault the same day, so the replay is there whenever you need it.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CLOSING -->
+<section class="close">
+  <div class="wrap">
+    <span class="kicker" style="color:var(--gold-light)">Next Cohort · January 4, 2027 · Only 10 Seats</span>
+    <h2 style="margin-top:16px">Ready to see what your eyes <em>are saying?</em></h2>
+    <p>Book a reading with Samantha, give one to someone you love, or learn to read eyes yourself in the Academy.</p>
+    <div class="ctas">
+      <a href="#readings" class="btn btn-gold">Get a Reading</a>
+      <a href="https://link.fastpaydirect.com/gift-card/6b0f121d710da10acf6c3d6f" class="btn btn-ghost">Give a Gift Card</a>
+      <a href="#enroll" class="btn btn-ghost">Join the Academy</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
 <footer>
-  <div class="footer-top">
-    <div class="footer-logo"><img src="assets/logo-white.png" alt="Healing Eyes"></div>
-    <div class="footer-tag">Iridology &amp; Sclerology</div>
-  </div>
-  <div class="footer-cols">
-    <div class="footer-col">
-      <h4>Connect</h4>
-      <a href="#readings">Readings →</a>
-      <a href="https://www.amazon.com/shop/healingeyes" target="_blank" rel="noopener sponsored">Shop on Amazon</a>
-      <a href="https://www.tiktok.com/@healingeyesholistics">Reach Samantha on TikTok</a>
-      <a href="legal.html">Legal</a>
+  <div class="wrap">
+    <div class="ft">
+      <div>
+        <img src="assets/logo-white.png" alt="Healing Eyes">
+        <p>Samantha McGee, Iridologist &amp; Sclerologist. Iris and sclera readings for people around the world.</p>
+      </div>
+      <div>
+        <h4>Work With Samantha</h4>
+        <a href="#readings">Readings</a>
+        <a href="#gift">Gift Cards</a>
+        <a href="#academy">The Academy</a>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <a href="https://www.tiktok.com/@healingeyesholistics" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://www.amazon.com/shop/healingeyes" target="_blank" rel="noopener sponsored">Shop on Amazon</a>
+        <a href="legal.html">Legal</a>
+      </div>
     </div>
-  </div>
-  <div class="footer-bottom">
-    <div class="copyright">© 2026 Healing Eyes. All Rights Reserved.</div>
-    <div class="disclaimer">Iridology and sclerology are not diagnostic tools and are not a substitute for medical care. Information provided by Healing Eyes is for educational purposes only. As an Amazon Associate, Healing Eyes earns from qualifying purchases.</div>
+    <div class="fb">
+      <span>© 2026 Healing Eyes. All Rights Reserved.</span>
+      <span>Iridology and sclerology are not diagnostic tools and are not a substitute for medical care. Information provided by Healing Eyes is for educational purposes only. As an Amazon Associate, Healing Eyes earns from qualifying purchases.</span>
+    </div>
   </div>
 </footer>
-
-<script>
-document.querySelectorAll('.faq-item').forEach(item => {
-  item.addEventListener('click', () => item.classList.toggle('open'));
-});
-</script>
 
 </body>
 </html>
